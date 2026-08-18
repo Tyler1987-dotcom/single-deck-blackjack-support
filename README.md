@@ -2,40 +2,81 @@
 
 ## Support
 
-Welcome to the support page for Single Deck Blackjack 21.
+Welcome to the support page for **Single Deck Blackjack 21**.
 
-Single Deck Blackjack 21 is a blackjack game designed for entertainment and casual play.
+Single Deck Blackjack 21 is a blackjack game designed for entertainment, casual play, and tracking personal gameplay performance.
 
-### About the Game
+## About the Game
 
 - Single-deck blackjack gameplay
-- Play using virtual chips
+- Play blackjack against the dealer
+- No betting or wagering
+- No virtual chips or virtual currency
 - No real-money gambling
-- No real-money payouts
+- No real-money prizes or payouts
 - No in-app purchases
-- Game progress and statistics are stored locally on the device
-- No account is required
+- Gameplay statistics are stored locally on the device
+- No account or registration is required
 - No internet connection is required for gameplay
 
-### Frequently Asked Questions
+## Game Statistics
 
-**Does the game use real money?**
+Single Deck Blackjack 21 provides gameplay statistics that allow players to track their performance over time.
 
-No. All chips in the game are virtual and have no cash value.
+Statistics may include:
 
-**Can I win real money?**
+- Total hands played
+- Wins
+- Losses
+- Pushes
+- Win percentage
+- Number of blackjacks
+- Player busts
+- Dealer busts
+- Winning streaks
+- Losing streaks
 
-No. The game does not provide real-money prizes or payouts.
+Statistics are provided for informational and entertainment purposes.
 
-**Are my game statistics stored online?**
+## Frequently Asked Questions
 
-No. Game data is stored locally on your device.
+### Does the game use real money?
 
-**Does the game require an account?**
+No. Single Deck Blackjack 21 does not use real money.
 
-No account is required.
+### Does the game use chips?
 
-### Contact Support
+No. The game does not use virtual chips, betting chips, or virtual currency.
+
+### Can I place bets?
+
+No. The game does not include betting or wagering.
+
+### Can I win real money?
+
+No. The game does not provide real-money prizes, cash rewards, or payouts.
+
+### Does the game offer in-app purchases?
+
+No. Single Deck Blackjack 21 does not offer in-app purchases.
+
+### What statistics does the game track?
+
+The game tracks blackjack gameplay statistics such as hands played, wins, losses, pushes, win percentage, blackjacks, busts, and streaks.
+
+### Are my game statistics stored online?
+
+No. Gameplay statistics are stored locally on your device and are not transmitted to our servers.
+
+### Does the game require an account?
+
+No. No account or registration is required.
+
+### Does the game require an internet connection?
+
+No. The game can be played without an internet connection.
+
+## Contact Support
 
 If you experience a problem with the app, please open an issue in this repository:
 
@@ -47,3 +88,4 @@ Please include:
 - iOS version
 - Description of the problem
 - Steps to reproduce the problem
+- Screenshot of the issue, if applicable
