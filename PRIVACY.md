@@ -1,6 +1,6 @@
 # Privacy Policy — Single Deck Blackjack 21
 
-**Effective Date: August 17, 2026**
+**Effective Date: August 18, 2026**
 
 Single Deck Blackjack 21 respects your privacy.
 
@@ -10,15 +10,31 @@ Single Deck Blackjack 21 does not collect, transmit, sell, or share personal inf
 
 The app does not require an account or registration.
 
-## Game Data
+## Game Data and Statistics
 
-Game progress, virtual chips, game statistics, and other gameplay information are stored locally on your device.
+Single Deck Blackjack 21 stores gameplay information and statistics locally on the user's device.
+
+This may include:
+
+- Hands played
+- Wins
+- Losses
+- Pushes
+- Win percentage
+- Blackjacks
+- Player busts
+- Dealer busts
+- Winning streaks
+- Losing streaks
+- Other gameplay statistics
+
+This information is used solely to provide gameplay features and display statistics within the app.
 
 This information is not transmitted to our servers.
 
 ## Internet Connection
 
-The game does not require an internet connection for gameplay.
+Single Deck Blackjack 21 does not require an internet connection for gameplay or for viewing locally stored gameplay statistics.
 
 ## Third-Party Services
 
@@ -28,18 +44,26 @@ Single Deck Blackjack 21 does not use third-party analytics, advertising network
 
 Single Deck Blackjack 21 does not offer in-app purchases.
 
-The game uses virtual chips only. Virtual chips have no cash value and cannot be exchanged or redeemed for real money or prizes.
+The app does not include betting, wagering, virtual currency, real-money gambling, cash rewards, or real-money payouts.
+
+## Data Storage
+
+Gameplay data and statistics are stored locally on the user's device.
+
+The developer does not have access to the user's locally stored gameplay statistics.
+
+If the app is deleted, or the app's local data is otherwise removed, locally stored gameplay statistics may also be deleted.
 
 ## Children's Privacy
 
-Because the app does not collect personal information, we do not knowingly collect personal information from children or other users.
+Because the app does not collect personal information, Single Deck Blackjack 21 does not knowingly collect personal information from children or other users.
 
 ## Changes to This Privacy Policy
 
-If this privacy policy changes, the updated version will be posted on this page.
+If this Privacy Policy changes, the updated version will be posted on this page with a revised effective date.
 
 ## Contact
 
-If you have questions about this Privacy Policy or the app, please open an issue in our support repository:
+If you have questions about this Privacy Policy or Single Deck Blackjack 21, please open an issue in our support repository:
 
 https://github.com/Tyler1987-dotcom/single-deck-blackjack-support/issues
